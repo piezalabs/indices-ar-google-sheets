@@ -69,7 +69,7 @@ Si B3 es mayor que C3, el sueldo de junio le ganó a la inflación acumulada (co
 - [¿El plazo fijo le gana a la inflación?](https://indices.piezalabs.com/plazo-fijo-vs-inflacion-en-google-sheets?utm_source=github&utm_medium=referral&utm_campaign=n007&utm_content=readme-plazo-fijo)
 
 ## Gratis y Pro
-Gratis: 100 consultas por día y por planilla, sin registro. El plan Pro quita el límite diario
+Gratis: 100 consultas por día y por planilla, sin registro. El plan Pro sube el límite a 5.000 consultas por día
 ([detalle y precio](https://indices.piezalabs.com/?utm_source=github&utm_medium=referral&utm_campaign=n007&utm_content=readme-pro#pro)). El complemento no lee el contenido
 de tus celdas: sólo consulta el valor del índice (ver [privacidad](https://indices.piezalabs.com/privacidad?utm_source=github&utm_medium=referral&utm_campaign=n007&utm_content=readme-privacidad)).
 
